@@ -1,1 +1,22 @@
-Welcome to the dev-mobile-m2 wiki!
+# Documentation WakeUp
+
+Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour faciliter la navigation à travers la documentation.
+
+## Sommaire
+
+- [Présentation du Projet](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction)
+- [Fonctionnalités Principales](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#fonctionnalit%C3%A9s-principales)
+  - [Automatisation des Réveils](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#automatisation-des-r%C3%A9veils)
+  - [Importation d'Emplois du Temps](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#importation-demplois-du-temps)
+  - [Personnalisation des Alarmes](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#personnalisation-des-alarmes)
+  - [Gestion du Temps de Préparation](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#gestion-du-temps-de-pr%C3%A9paration)
+  - [Trajet Personnalisé](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#trajet-personnalis%C3%A9)
+- [Comment Ça Marche](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#comment-%C3%A7a-marche)
+- [À Propos de React Native](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#%C3%A0-propos-de-react-native)
+
+## Installation
+
+- [Prérequis](https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#pr%C3%A9requis)
+- [Installation du Projet] (https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#installation-du-projet)
+
+Nous vous encourageons à explorer chaque section pour une compréhension approfondie de WakeUp. Si vous avez des questions ou des suggestions, n'hésitez pas à [nous contacter](docs/contact.md).
