@@ -2,7 +2,7 @@
 
 Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour faciliter la navigation à travers la documentation.
 
-## Sommaire
+## Introduction
 
 - [Présentation du Projet](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction)
 - [Fonctionnalités Principales](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#fonctionnalit%C3%A9s-principales)
@@ -18,5 +18,20 @@ Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour 
 
 - [Prérequis](https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#pr%C3%A9requis)
 - [Installation du Projet](https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#installation-du-projet)
+
+## Architecture
+
+- [Structure du Projet](https://github.com/vaz8u/dev-mobile-m2/wiki/Architecture#structure-du-projet)
+- [Composants Principaux](https://github.com/vaz8u/dev-mobile-m2/wiki/Architecture#composants-principaux)
+
+## Configuration
+
+- [Configuration de l'environnement](https://github.com/vaz8u/dev-mobile-m2/wiki/Configuration#configuration-de-lenvironnement)
+- [Variables d'Environnement](https://github.com/vaz8u/dev-mobile-m2/wiki/Configuration#variables-denvironnement)
+
+## Tests
+
+- [Instructions pour les Tests](https://github.com/vaz8u/dev-mobile-m2/wiki/Tests#instructions-pour-les-tests)
+- [Rapports de Couverture de Code](https://github.com/vaz8u/dev-mobile-m2/wiki/Tests#rapports-de-couverture-de-code)
 
 Nous vous encourageons à explorer chaque section pour une compréhension approfondie de WakeUp. Si vous avez des questions ou des suggestions, n'hésitez pas à [nous contacter](docs/contact.md).
