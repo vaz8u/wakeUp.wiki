@@ -17,6 +17,6 @@ Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour 
 ## Installation
 
 - [Prérequis](https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#pr%C3%A9requis)
-- [Installation du Projet] (https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#installation-du-projet)
+- [Installation du Projet](https://github.com/vaz8u/dev-mobile-m2/wiki/Installation#installation-du-projet)
 
 Nous vous encourageons à explorer chaque section pour une compréhension approfondie de WakeUp. Si vous avez des questions ou des suggestions, n'hésitez pas à [nous contacter](docs/contact.md).
