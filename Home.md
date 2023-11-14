@@ -34,4 +34,17 @@ Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour 
 - [Instructions pour les Tests](https://github.com/vaz8u/dev-mobile-m2/wiki/Tests#instructions-pour-les-tests)
 - [Rapports de Couverture de Code](https://github.com/vaz8u/dev-mobile-m2/wiki/Tests#rapports-de-couverture-de-code)
 
+## Déploiement
+
+- [Instructions de Déploiement](https://github.com/vaz8u/dev-mobile-m2/wiki/D%C3%A9ploiement#instructions-de-d%C3%A9ploiement)
+
+## Problèmes connus
+
+- [Liste des Problèmes Connus](https://github.com/vaz8u/dev-mobile-m2/wiki/Probl%C3%A8mes-connus#liste-des-probl%C3%A8mes-connus)
+
+## Ressources additionnelles
+
+- [Liens Utiles](https://github.com/vaz8u/dev-mobile-m2/wiki/Ressources-Additionnelles#liens-utiles)
+- [Contact](https://github.com/vaz8u/dev-mobile-m2/wiki/Ressources-Additionnelles#contact)
+
 Nous vous encourageons à explorer chaque section pour une compréhension approfondie de WakeUp. Si vous avez des questions ou des suggestions, n'hésitez pas à [nous contacter](docs/contact.md).
