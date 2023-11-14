@@ -79,14 +79,4 @@ WakeUp s'efforce de fournir une documentation complète, à jour et accessible p
 
 
 
-## Diagramme Mermaid.js
-
-```mermaid
-graph TD
-  A[Client] -->|Request| B[Server]
-  B -->|Response| A
-
-
-
-
 
