@@ -16,9 +16,9 @@ Point clé de l'application, cet algorithme va récupérer les différentes info
 `tempsTrajet` est donnée par le service [Trajet](https://github.com/vaz8u/wakeUp/wiki/Services#trajet)
 
 ## Calcul
-`debutTravail - (tempsTrajet + tempsReveil + tempsArriver)`
+Résultat = `debutTravail - (tempsTrajet + tempsReveil + tempsArriver)`
 
-Si le nombre est inférieur à 0, on ajoute 1300 (soit un jour en minutes), cela signifie que l'alarme s'allumera la veille.
+Si le résultat est inférieur à 0, on ajoute 1300 (soit un jour en minutes) au résultat, cela signifie que l'alarme s'allumera la veille.
 
 ## Résultat
 La fonction retourne finalement l'heure d'activation de l'alarme en minutes.
