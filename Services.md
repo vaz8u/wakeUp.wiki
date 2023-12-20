@@ -1,4 +1,10 @@
 # Api
+
+## Comment récupérer la clé API ?
+Pour ne pas divulguer la clé API et compromettre le projet, nous avons utilisé les **variables d'environnement** pour que la clé ne soit pas explicite dans le code.
+
+Pour récupérer la clé API, merci de demander le fichier `.env` à un membre de l'équipe et rajouter ce fichier à la racine du projet.
+
 ## Trajet
 Pour pouvoir gérer les trajets, nous utilisons une Api provenant du site [GeoApify](https://www.geoapify.com/).
 Le fichier trajet.ts contient 3 fonctions : 
