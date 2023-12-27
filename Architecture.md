@@ -13,3 +13,9 @@ graph TD
 Présentation des composants clés de l'application et de leur rôle.
 
 ## Architecture de la base de données
+```mermaid
+classDiagram
+class Alarm {
+  String name
+}
+```
