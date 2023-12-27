@@ -11,3 +11,5 @@ graph TD
 
 ## Composants Principaux
 Présentation des composants clés de l'application et de leur rôle.
+
+## Architecture de la base de données
