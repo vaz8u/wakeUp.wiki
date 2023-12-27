@@ -20,5 +20,13 @@ class Alarm {
   Date triggeredDate
   Boolean alarmSound
   Boolean vibratorSound
+  getName() String
+  setName(String name)
+  getTriggeredDate() Date
+  setTriggeredDate(Date triggeredDate)
+  getAlarmSound() Boolean
+  setAlarmSound(Boolean alarmSound)
+  getVibratorSound() Boolean
+  setVibratorSound(Boolean vibratorSound)
 }
 ```
