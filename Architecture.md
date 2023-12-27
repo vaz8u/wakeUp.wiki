@@ -17,5 +17,8 @@ Présentation des composants clés de l'application et de leur rôle.
 classDiagram
 class Alarm {
   String name
+  Date triggeredDate
+  Boolean alarmSound
+  Boolean vibratorSound
 }
 ```
