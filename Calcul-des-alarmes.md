@@ -3,7 +3,9 @@ Le fichier **calculAlarmeService.ts** contient un algorithme qui permet de calcu
 
 Point clé de l'application, cet algorithme va récupérer les différentes informations donnés par l'utilisateur pour atteindre l'objectif principal de l'application.
 
-## Pour ce faire, l'algorithme prend en entrée 4 entiers
+## Données utilisées
+Pour ce faire, l'algorithme prend en entrée 4 entiers
+
 * `debutTravail` : heure de début de travail en minutes (à partir de 0h00)
 * `tempsTrajet` : temps du trajet en minutes
 * `tempsReveil` : temps pour se réveiller en minutes
