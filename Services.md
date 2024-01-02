@@ -18,3 +18,14 @@ Le fichier trajet.ts contient 3 fonctions :
 **trajet**
 >Prends en entrée deux adresses (départ et arrivée) et retourne le temps de trajet en voiture en minutes et la distance en kilomètres.
 ⚠️ format des adresses : `adresse = { nrue: '', rue: '', ville: '' };`
+
+
+# Notification d'Alarme
+Pour que l'alarme soit une vraie alarme sur le téléphone, on doit activer une notification sur le téléphone.
+
+Modules éxistants : 
+* [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) : deprecated
+* [react-native-notifications](https://github.com/wix/react-native-notifications) : pas assez complet
+* **[Notifee](https://notifee.app/)** : 👍 
+
+On utilise le module **Notifee** qui est le plus complet, simple et déployable sur iOS & Android avec une bonne [documentation](https://notifee.app/react-native/docs/installation).
