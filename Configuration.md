@@ -1,7 +1,13 @@
 # Configuration
 
 ## Configuration de l'Environnement
-Paramètres et configurations spécifiques à l'environnement de développement ou de production.
+Le projet à été crée en utilisant **VSCode** comme éditeur de code.
+
+Pour débuter sur le projet : 
+* Récupérez le projet sur la page Github du projet correspondant à sa branche **develop**.
+* Installez la **lts** de **nodeJS** sur le [site](https://nodejs.org/en) si ce n'est pas déjà fait.
+* Ouvrez un terminal à la racine du projet et faites la commande : `npm install` qui va créer le dossier node_modules et télécharger les dépendances du projet (⚠️ fichier volumineux).
 
 ## Variables d'Environnement
-Le cas échéant, mentionnez les variables d'environnement utilisées dans le projet.
+Ce projet utilise des variables d'environnement, notamment pour les clés API.
+Il faut récupérer le fichier .env auprès d'un développeur du projet.
