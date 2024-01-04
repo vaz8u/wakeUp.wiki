@@ -23,7 +23,7 @@ Le fichier trajet.ts contient 3 fonctions :
 # Notification d'Alarme
 Pour que l'alarme soit une vraie alarme sur le téléphone, on doit activer une notification sur le téléphone.
 
-Modules éxistants : 
+Modules existants étudiés : 
 * [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) : deprecated
 * [react-native-notifications](https://github.com/wix/react-native-notifications) : pas assez complet
 * **[Notifee](https://notifee.app/)** : 👍 
