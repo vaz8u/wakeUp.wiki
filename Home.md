@@ -11,6 +11,7 @@ Bienvenue dans la documentation de WakeUp. Cette page contient un sommaire pour 
   - [Personnalisation des Alarmes](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#personnalisation-des-alarmes)
   - [Gestion du Temps de Préparation](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#gestion-du-temps-de-pr%C3%A9paration)
   - [Trajet Personnalisé](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#trajet-personnalis%C3%A9)
+  - [Systeme de cache](https://github.com/vaz8u/wakeUp/wiki/Syst%C3%A8me-de-cache)
 - [Comment Ça Marche](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#comment-%C3%A7a-marche)
 - [À Propos de React Native](https://github.com/vaz8u/dev-mobile-m2/wiki/Introduction#%C3%A0-propos-de-react-native)
 
