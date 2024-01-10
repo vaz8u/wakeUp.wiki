@@ -6,3 +6,10 @@ Le principe serait de charger une unique fois les données au démarage de l'app
 Dans le cas où l'utilisateur fermerait l'application sans avoir de connexion internet, il faudrait enregistrer les données afin que lorsqu'il rouvre l'application, les données modifiées ne soient pas perdues.
 
 Cela implique donc qu'il faut implémenter un mode hors ligne. Ce mode chargerait à partir d'un fichier local les données qui n'ont pas été synchronisées avec la base de données.
+
+# Implémentation
+Le package npm qui sera utilisé est [@react-native-async-storage/async-storage](https://react-native-async-storage.github.io/async-storage/docs/install)
+Les données qui seront enregistrées dans le cache sont : 
+- sauvegarder les préférences de thèmes
+- sauvegarder la langue (si implémentée)
+- fetch une seule fois les données de la bdd
