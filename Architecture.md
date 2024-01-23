@@ -4,9 +4,17 @@
 Une vue d'ensemble de la structure des répertoires et des fichiers.
 
 ```mermaid
-graph TD
-  A[Client] -->|Request| B[Server]
-  B -->|Response| A
+graph
+  dev-mobile-m2-->app
+  dev-mobile-m2-->assets
+  assets-->fonts
+  assets-->images
+  dev-mobile-m2-->components
+  dev-mobile-m2-->constants
+  dev-mobile-m2-->services
+  dev-mobile-m2-->wake-up-api
+  wake-up-api-->src
+  wake-up-api-->test
 ```
 
 ## Composants Principaux
