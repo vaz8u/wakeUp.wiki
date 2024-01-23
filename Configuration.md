@@ -12,3 +12,11 @@ Pour débuter sur le projet :
 Ce projet utilise des variables d'environnement, notamment pour les clés API (voir le wiki associé [ici](https://github.com/vaz8u/wakeUp/wiki/Services#comment-r%C3%A9cup%C3%A9rer-la-cl%C3%A9-api)).
 
 Il faut récupérer le fichier `.env` auprès d'un développeur du projet.
+
+### API
+Pour pouvoir utiliser l'API, un fichier .env.example est fourni :
+```
+JWT_SECRET=# Chaine utilisée pour créer un JWT lors de la connexion
+DB_CONNECTION=# Chaine de connexion à la base de donnée
+```
+Ce fichier peut être renommé en `.env.development` ou `.env.production`.
