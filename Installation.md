@@ -1,7 +1,15 @@
 # Installation
 
 ## Prérequis 
-Liste des logiciels, bibliothèques, et autres éléments nécessaires pour faire fonctionner le projet.
+nodeJS
 
 ## Installation du Projet
-Instructions pour cloner le dépôt, installer les dépendances, et configurer l'environnement.
+```bash 
+# Installation des dépendances de l'application
+cd dev-mobile-m2
+npm install
+
+# Installation des dépendances de l'API
+cd dev-mobile-m2/wakeUp-api
+npm install
+```
