@@ -18,7 +18,7 @@ graph
 ```
 
 ## Composants Principaux
-Présentation des composants clés de l'application et de leur rôle.
+Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossier `wake-up-api` contient la logique de l'API.
 
 ## Architecture de la base de données
 ```mermaid
