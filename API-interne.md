@@ -4,6 +4,9 @@ Une API interne a été développée avec [NestJs](https://nestjs.com/) afin de 
 - Opérations CRUD sur un compte
 - Connexion via mot de passe + identifiant
 
+# Configuration
+Avant de pouvoir utiliser l'API, il faut la [configurer](https://github.com/vaz8u/wakeUp/wiki/Configuration#api)
+
 # Lancer l'API
 Il existe 4 scripts pour lancer l'API :
 ```json
