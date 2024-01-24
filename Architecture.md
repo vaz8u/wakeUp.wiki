@@ -24,6 +24,7 @@ Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossi
 ```mermaid
 classDiagram
 class Alarm {
+  String id
   String name
   Date triggeredDate
   Boolean alarmSound
@@ -36,5 +37,12 @@ class Alarm {
   setAlarmSound(Boolean alarmSound)
   getVibratorSound() Boolean
   setVibratorSound(Boolean vibratorSound)
+} 
+class Account {
+  String id
+  String username
+  String password
 }
+Alarm "1" -- "*" Account
+
 ```
