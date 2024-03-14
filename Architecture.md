@@ -19,8 +19,15 @@ graph
 
 ## Composants Principaux
 Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossier `wake-up-api` contient la logique de l'API.
+Nous utilisons graphql pour l'API.
+Nous utilisons mongodb pour la base de données.
 
 ## Architecture de la base de données
+Notre base de données est représentées par deux classes:
+  - une classe Alarm représentant les informations d'une alarme
+  - une classe Account représentant les informations d'un utilisateur
+
+Diagramme de classe:
 ```mermaid
 classDiagram
 class Alarm {
