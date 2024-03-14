@@ -26,9 +26,10 @@ Pour que l'alarme soit une vraie alarme sur le téléphone, on doit activer une 
 Modules existants étudiés : 
 * [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) : deprecated
 * [react-native-notifications](https://github.com/wix/react-native-notifications) : pas assez complet
-* **[Notifee](https://notifee.app/)** : 👍 
+* [Notifee](https://notifee.app/) : Incompatible (problèmes d'installation)
+* [expo-notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) : 👍 
 
-On utilise le module **Notifee** qui est le plus complet, simple et déployable sur iOS & Android avec une bonne [documentation](https://notifee.app/react-native/docs/installation).
+On utilise le module **Expo Notifications** qui n'est le plus complet, mais simple et déployable sur iOS & Android et Expo avec une bonne documentation.
 
 # Système de cache
 ## Concept
