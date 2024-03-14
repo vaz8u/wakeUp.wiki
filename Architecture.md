@@ -17,6 +17,10 @@ graph
   wake-up-api-->test
 ```
 
+Un diagramme Use Case de notre application.
+
+![use_case drawio](https://github.com/vaz8u/wakeUp/assets/59067368/70b6527d-7545-495b-a428-daf5f483d30a)
+
 ## Composants Principaux
 Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossier `wake-up-api` contient la logique de l'API.
 Nous utilisons graphql pour l'API.
