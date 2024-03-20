@@ -23,6 +23,7 @@ Ce fichier peut être renommé en `.env.development` ou `.env.production`.
 
 ### EAS
 Nous avons utilisé [Expo Application Services](https://expo.dev/eas) pour essayer de déployer l'application et récupérer un token pour mettre en place les notifications sur l'application
+
 Lors du premier lancement du projet, il est possible qu'il demande des identifiants pour EAS, les voici (il peuvent s'ajouter au .env)
 ```
 EXPO_USERNAME="vaz8u"
