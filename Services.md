@@ -23,13 +23,42 @@ Le fichier trajet.ts contient 3 fonctions :
 # Notification d'Alarme
 Pour que l'alarme soit une vraie alarme sur le téléphone, on doit activer une notification sur le téléphone.
 
-Modules existants étudiés : 
+## Modules existants étudiés
 * [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) : deprecated
 * [react-native-notifications](https://github.com/wix/react-native-notifications) : pas assez complet
 * [Notifee](https://notifee.app/) : Incompatible (problèmes d'installation)
 * [expo-notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) : 👍 
 
 On utilise le module **Expo Notifications** qui n'est le plus complet, mais simple et déployable sur iOS & Android et Expo avec une bonne documentation.
+
+## Tokens
+
+Les notifications ne sont testables uniquement sur un appareil physique, un pop-up d'alerte s'affiche si une notification veut être envoyée depuis un émulateur.
+
+Un token est nécessaire pour envoyer des notifications pour plusieurs raisons :
+* **Identification de l’appareil** : Le token est unique pour chaque appareil et application. Il permet au serveur de notifications de savoir à quel appareil envoyer la notification.
+* **Sécurité** : Le token agit comme une sorte de clé secrète entre votre application et le serveur de notifications. Sans ce token, n’importe qui pourrait potentiellement envoyer des notifications à votre application.
+* **Gestion des permissions** : Lorsqu’une application demande la permission d’envoyer des notifications à un utilisateur et que l’utilisateur accepte, le système d’exploitation de l’appareil génère un token. Cela signifie que si vous avez le token, vous avez la permission d’envoyer des notifications.
+
+Pour pouvoir générer un token, le projectId du projet est nécessaire. Il a fallu créer un projet sur [Expo Application Services](https://expo.dev/eas) pour récupérer le projectId, pour plusieurs raisons :
+
+* **Identification du projet** : Chaque projet sur une plateforme de notifications (comme Firebase Cloud Messaging, utilisé par Expo) a un projectId unique. Ce projectId permet à la plateforme de notifications de savoir quelles notifications appartiennent à quel projet.
+* **Sécurité** : Le projectId sert de clé secrète entre votre application et le serveur de notifications. Sans le projectId, il serait possible pour des acteurs malveillants d’envoyer des notifications à votre application.
+* **Gestion des services** : Le projectId est utilisé pour activer et gérer les services de notifications pour votre application sur la plateforme de notifications.
+
+## Notifications
+Pour gérer les propriétés des notifications, nous avons fait un model de classe Notification, qui peut gérer : 
+* titre de l'alarme
+* description
+* date d'activation
+* vibration
+* son
+* couleur lumière led (android)
+* data interne
+
+Les notifications possèdent deux boutons quand l'utilisateur appuie longtemps sur la notification ou la fait défiler vers le bas : 
+* **Faire disparaitre**: efface la notification
+* **Snooze** : Prévoit une nouvelle notification qui s'activera 5 minutes après le click sur ce bouton 
 
 # Système de cache
 ## Concept
