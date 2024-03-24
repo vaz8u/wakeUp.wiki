@@ -5,8 +5,11 @@ Pour ne pas divulguer la clé API et compromettre le projet, nous avons utilisé
 
 Pour récupérer la clé API, merci de demander le fichier `.env` à un membre de l'équipe et rajouter ce fichier à la racine du projet.
 
+
 ## Trajet
 Pour pouvoir gérer les trajets, nous utilisons une Api provenant du site [GeoApify](https://www.geoapify.com/).
+
+### Fonctions
 Le fichier trajet.ts contient 3 fonctions : 
 
 **adresseToCoords**
@@ -19,6 +22,32 @@ Le fichier trajet.ts contient 3 fonctions :
 >Prends en entrée deux adresses (départ et arrivée) et retourne le temps de trajet en voiture en minutes et la distance en kilomètres.
 ⚠️ format des adresses : `adresse = { nrue: '', rue: '', ville: '' };`
 
+### Routing
+Pour pouvoir calculer le temps de trajet et la distance entre 2 points géographiques, on utilise le Routing API de l'API utilisée.
+Cette API est très puissante mais nous n'utilisons pas toutes ses fonctionnalités.
+
+Nous proposons uniquement de choisir le mode de déplacement, le déplacement à pieds, en transports en commun ou en voiture.
+
+Voici la requête : 
+
+`const response = await fetch(https://api.geoapify.com/v1/routing?waypoints=${depart}|${arrivee}&mode=${mode}&apiKey=${API_KEY_TRAJET}, requestOptions);`
+* waypoints: Cette partie de l’URL contient les coordonnées des points de départ et d’arrivée. Les valeurs de depart et arrivee sont insérées dynamiquement dans l’URL, formatés par la `fonction getCoordinates(adresse)`.
+* mode: Ce paramètre spécifie le mode de transport (walk, transit, drive,...).
+* apiKey: La clé d’API API_KEY_TRAJET est utilisée pour authentifier la requête.
+
+Pour plus d'informations : [Routing API](https://apidocs.geoapify.com/docs/routing/#routing)
+
+### Géocodage
+Pour obtenir les coordonnées géographiques (latitude et longitude) d’une adresse, nous utilisons l’API de géocodage de Geoapify. 
+
+Voici la requête :
+
+`const response = await fetch(https://api.geoapify.com/v1/geocode/search?text=${adresse}&format=json&apiKey=${API_KEY_TRAJET}, requestOptions);`
+
+* adresse: Cette partie de l’URL contient l’adresse que vous souhaitez géocoder. La valeur de adresse est insérée dynamiquement dans l’URL.
+* apiKey: La clé d’API API_KEY_TRAJET est utilisée pour authentifier la requête.
+
+Pour plus d’informations : [Géocodage API](https://www.geoapify.com/geocoding-api)
 
 # Notification d'Alarme
 Pour que l'alarme soit une vraie alarme sur le téléphone, on doit activer une notification sur le téléphone.
