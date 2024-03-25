@@ -12,6 +12,14 @@ Nous avons donc essayé de changer le script de démarrage, de définir des vari
 
 Nous en sommes donc venus à utiliser une autre méthode.
 
+### Problèmes avec Azure
+Dans un premier temps, nous avons fait des recherches pour stocker les clés Api et autres secrets de l'application, tout comme le déploiement de la BDD.
+Or pour lier le back de l'application en React Native à Azure, il était conseillé d'utiliser [React Native Azure Auth](https://github.com/vmurin/react-native-azure-auth). 
+
+Cependant, cette librairie n'était pas compatible avec notre projet, même si tout les éléments étaient configurés sur Azure, soit la CosmosDB pour la base de données, un coffre de clés pour garder les secrets tout ça dans un groupe de ressources.
+
+Une des solutions aurait été de faire une Api avec des requêtes HTML mais cela aurait pris plus de temps et un inconvenant supplémentaire, c'est pour cela que l'on a décidé d'utiliser notre propre Api.
+
 ## Déploiement sur une Raspberry PI4
 Un membre du groupe disposant d'une raspberry pi4 chez soit, nous avons décidé de déployer notre code dessus et de lancer son exécution pour y accéder via l'adresse ip publique.
 
