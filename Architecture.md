@@ -59,6 +59,85 @@ Notre base de données est représentées par deux classes:
   - une classe Alarm représentant les informations d'une alarme
   - une classe Account représentant les informations d'un utilisateur
 
+```mermaid
+classDiagram
+    class Alarm {
+        _id: String
+        name: String
+        triggeredDate: String
+        alarmSound: Boolean
+        vibratorSound: Boolean
+        activated: Boolean
+    }
+    class Account {
+        _id: String
+        username: String
+        alarms: Alarm[*]
+    }
+    class LoginResponse {
+        access_token: String
+        account: Account
+    }
+    class Query {
+        accounts: Account[*]
+        account(username: String): Account
+        alarms: Alarm[*]
+        alarm(id: String): Alarm
+        alarmsByUserId(id: String): Alarm[*]
+        logout: Boolean
+    }
+    class Mutation {
+        createAccount(createAccountInput: CreateAccountInput): Account
+        updateAccount(updateAccountInput: UpdateAccountInput): Account
+        removeAccount(username: String): Boolean
+        createAlarm(alarmInput: CreateAlarmInput): Alarm
+        updateAlarm(updateAlarmInput: UpdateAlarmInput): Alarm
+        deleteAlarm(alarmId: String): Boolean
+        activateAlarm(id: String): Alarm
+        deactivateAlarm(id: String): Alarm
+        login(loginAccountInput: LoginAccountInput): LoginResponse
+    }
+    class CreateAccountInput {
+        username: String
+        password: String
+    }
+    class UpdateAccountInput {
+        username: String
+        password: String
+        target: String
+    }
+    class CreateAlarmInput {
+        name: String
+        transportMethod: String
+        departure: String
+        arrival: String
+        wakeUpTime: String
+        arriveTime: String
+        repetition: Boolean
+        days: Boolean[*]
+        arrivalTime: String
+        departureTime: String
+        triggeredDate: String
+        alarmSound: Boolean
+        vibratorSound: Boolean
+        activated: Boolean
+    }
+    class UpdateAlarmInput {
+        id: String
+        name: String
+        triggeredDate: String
+        alarmSound: Boolean
+        vibratorSound: Boolean
+        activated: Boolean
+    }
+    class LoginAccountInput {
+        username: String
+        password: String
+    }
+    Account "1" -- "*" Alarm : has
+    LoginResponse -- Account : has
+```
+
 Diagramme de classe:
 ```mermaid
 classDiagram
