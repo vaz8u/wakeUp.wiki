@@ -1,21 +1,49 @@
 # Architecture
 
 ## Structure du Projet
-Une vue d'ensemble de la structure des répertoires et des fichiers.
+Une vue d'ensemble de la structure des répertoires du projet.
 
 ```mermaid
 graph
   dev-mobile-m2-->app
   dev-mobile-m2-->assets
+  app-->tabs
+  app-->pages
   assets-->fonts
   assets-->images
   dev-mobile-m2-->components
+  components-->__tests__
   dev-mobile-m2-->constants
+  dev-mobile-m2-->coverage
+  dev-mobile-m2-->ios
+  dev-mobile-m2-->android
+  dev-mobile-m2-->models
   dev-mobile-m2-->services
+  services-->api
+  dev-mobile-m2-->styles
   dev-mobile-m2-->wake-up-api
   wake-up-api-->src
   wake-up-api-->test
 ```
+
+Descriptions des dossiers : 
+* app : contient les pages visuelles de l'application
+* assets
+  * fonts : Police
+  * images : Icone et splash screen
+* components : Composants des pages pour ne pas surcharger les fichiers du dossier 'app'
+  * tests : fichiers de tests
+* constants : Constantes globales
+* coverage : dossier de rapport de recouvrement de tests avec des fichiers HTML permettant de visualiser les lignes du code testés.
+* ios : version de l'application pour une utilisation sur un appareil sous iOS
+* android : version de l'application pour une utilisation sur un appareil sous Android
+* models : classes d'objets
+* services : algorithmes 
+  * api : algoritmhes liés à l'API interne
+* styles : styles
+* wake-up-api :
+  * src : code source
+  * test : fichiers de tests
 
 Un diagramme Use Case de notre application.
 
