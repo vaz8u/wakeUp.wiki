@@ -23,6 +23,30 @@ Une des solutions aurait été de faire une Api avec des requêtes HTML mais cel
 ## Déploiement sur une Raspberry PI4
 Un membre du groupe disposant d'une raspberry pi4 chez soit, nous avons décidé de déployer notre code dessus et de lancer son exécution pour y accéder via l'adresse ip publique.
 
+# SonarCloud Quality Gate
+Nous avons créé une Quality Gate personnalisée pour ce projet.
+## Conditions sur le nouveau code
+
+Les conditions sur le nouveau code s'appliquent à toutes les branches et aux Pull Requests.
+
+| Métrique | Description | Opérateur | Valeur |
+| --- | --- | --- | --- |
+| Couverture | Pourcentage de code couvert par les tests | est inférieur à | 80.0% |
+| Lignes dupliquées (%) | Pourcentage de lignes de code dupliquées | est supérieur à | 3.0% |
+| Note de maintenabilité | Indice de facilité de maintenabilité du code | est pire que | A |
+| Note de fiabilité | Indice de fiabilité du code | est pire que | A |
+| Points chauds de sécurité examinés | Pourcentage de points chauds de sécurité qui ont été examinés | est inférieur à | 100% |
+| Note de sécurité | Indice de sécurité du code | est pire que | A |
+
+## Conditions sur l'ensemble du code
+
+Les conditions sur l'ensemble du code ne s'appliquent qu'aux branches à longue durée de vie.
+
+| Métrique | Description | Opérateur | Valeur |
+| --- | --- | --- | --- |
+| Couverture | Pourcentage de code couvert par les tests | est inférieur à | 80.0% |
+
+
 ## Instructions de Déploiement
 
 
