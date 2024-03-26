@@ -23,6 +23,32 @@ Une des solutions aurait été de faire une Api avec des requêtes HTML mais cel
 ## Déploiement sur une Raspberry PI4
 Un membre du groupe disposant d'une raspberry pi4 chez soit, nous avons décidé de déployer notre code dessus et de lancer son exécution pour y accéder via l'adresse ip publique.
 
+# Workflows
+## Apk
+Ce workflow automatise le processus de construction et de publication de l’APK de l’application chaque fois qu’une pull request est créée sur la branche develop. Cela permet de s’assurer que l’application peut être correctement construite avant de fusionner les modifications dans la branche principale. Voici ce que fait chaque étape : 
+* Checkout repository : Cette étape utilise l’action actions/checkout@v3 pour obtenir une copie du code source du dépôt sur le runner.
+* Set up JDK 11 : Cette étape utilise l’action actions/setup-java@v2 pour installer la version 11 de JDK (Java Development Kit) sur le runner. La distribution adoptée est ‘adopt’.
+* Set up Node : Cette étape utilise l’action actions/setup-node@v3 pour installer la version 20.x de Node.js sur le runner.
+* Install dependencies : Cette étape exécute npm install pour installer toutes les dépendances du projet.
+* Build Android release : Cette étape entre dans le répertoire android du projet, rend le script gradlew exécutable, puis exécute ./gradlew assembleRelease pour construire l’APK de l’application en mode release.
+* Move APK : Cette étape crée un répertoire release (si ce n’est pas déjà fait), puis déplace l’APK construit dans ce répertoire et le renomme en wakeUp.apk.
+* Upload APK : Cette étape utilise l’action actions/upload-artifact@v3 pour télécharger l’APK construit en tant qu’artefact de l’exécution du workflow. L’artefact est nommé app et le chemin d’accès à l’APK est ./release/wakeUp.apk.
+
+## Build
+Ce workflow GitHub Actions est conçu pour effectuer une analyse de code avec SonarCloud chaque fois qu’un push est effectué sur les branches main ou develop, ou qu’une pull request est créée sur la branche develop. Voici ce que fait chaque étape :
+* Checkout repository : Cette étape utilise l’action actions/checkout@v3 pour obtenir une copie du code source du dépôt sur le runner. L’option fetch-depth: 0 est utilisée pour désactiver les clones peu profonds, ce qui permet une analyse plus pertinente.
+* Set up node : Cette étape exécute npm install pour installer toutes les dépendances du projet.
+* Test coverage : Cette étape exécute npm test -- --coverage --testResultsProcessor=jest-sonar-reporter --watchAll=false pour effectuer des tests et générer un rapport de couverture de code qui sera utilisé par SonarCloud.
+* SonarCloud Scan : Cette étape utilise l’action SonarSource/sonarcloud-github-action@master pour effectuer une analyse de code avec SonarCloud. Les tokens GITHUB_TOKEN et SONAR_TOKEN sont utilisés pour authentifier l’analyse auprès de SonarCloud et GitHub.
+
+## Ci
+Ce workflow GitHub Actions est conçu pour effectuer une intégration continue (CI) pour un projet Node.js chaque fois qu’un push est effectué sur la branche develop ou qu’une pull request est créée sur la branche develop. Voici ce que fait chaque étape :
+* Checkout repository : Cette étape utilise l’action actions/checkout@v4 pour obtenir une copie du code source du dépôt sur le runner.
+* Set up Node.js : Cette étape utilise l’action actions/setup-node@v4 pour installer la version 20 de Node.js sur le runner. Elle active également le cache pour les dépendances npm.
+* Install dependencies : Cette étape exécute npm ci pour installer les dépendances du projet à partir du fichier package-lock.json.
+* Build : Cette étape exécute npm run build --if-present pour construire le projet si un script de build est présent dans le fichier package.json.
+* Run tests : Cette étape exécute npm test pour lancer les tests du projet.
+
 # SonarCloud
 SonarCloud est un service d’analyse de code en ligne qui permet d’automatiser la revue de code pour détecter les bugs, les vulnérabilités et les problèmes de qualité du code.
 
