@@ -46,7 +46,11 @@ Descriptions des dossiers :
   * test : fichiers de tests
 
 Un diagramme use Case de notre application.
+Voici un diagramme qui présente les foncitonnalités disponibles de notre application et qui les relie aux fonctionnalités disponibles dans l'API.
 ![Diagramme sans nom drawio(2)](https://github.com/vaz8u/wakeUp/assets/71125325/dac8b268-c9f6-447e-ab94-4854c9ea344d)
+
+Voici un diagramme qui montre comment une requête client est traitée au niveau de l'API et des différentes couches
+![createAlarm](https://github.com/vaz8u/wakeUp/assets/71125325/22be3bbe-64eb-4607-ba40-fbf4b7d04a29)
 
 ## Composants Principaux
 Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossier `wake-up-api` contient la logique de l'API.
