@@ -46,7 +46,7 @@ Descriptions des dossiers :
   * test : fichiers de tests
 
 Un diagramme use Case de notre application.
-![Diagramme sans nom drawio](https://github.com/vaz8u/wakeUp/assets/71125325/5b8cd2b2-60e7-4e6a-88f6-952963a90bb2)
+![Diagramme sans nom drawio(1)](https://github.com/vaz8u/wakeUp/assets/71125325/fcda5af6-7f6e-4be7-9f9f-6e88102745f1)
 
 
 ## Composants Principaux
