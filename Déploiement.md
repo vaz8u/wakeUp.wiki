@@ -23,9 +23,18 @@ Une des solutions aurait été de faire une Api avec des requêtes HTML mais cel
 ## Déploiement sur une Raspberry PI4
 Un membre du groupe disposant d'une raspberry pi4 chez soit, nous avons décidé de déployer notre code dessus et de lancer son exécution pour y accéder via l'adresse ip publique.
 
-# SonarCloud Quality Gate
+# SonarCloud
+SonarCloud est un service d’analyse de code en ligne qui permet d’automatiser la revue de code pour détecter les bugs, les vulnérabilités et les problèmes de qualité du code.
+
+Le projet est lié avec le dépôt Github pour qu'une analyse se fasse à chaque pull request à l'aide d'un Workflow.
+
+L'analyse est configurée des règles spécifiques pour l’analyse de JavaScript/TypeScript.
+
+Il nous permet aussi ajouter un badge SonarCloud au wiki GitHub pour montrer l’état de la qualité du code du projet.
+
+## SonarCloud Quality Gate
 Nous avons créé une Quality Gate personnalisée pour ce projet.
-## Conditions sur le nouveau code
+### Conditions sur le nouveau code
 
 Les conditions sur le nouveau code s'appliquent à toutes les branches et aux Pull Requests.
 
@@ -38,13 +47,24 @@ Les conditions sur le nouveau code s'appliquent à toutes les branches et aux Pu
 | Points chauds de sécurité examinés | Pourcentage de points chauds de sécurité qui ont été examinés | est inférieur à | 100% |
 | Note de sécurité | Indice de sécurité du code | est pire que | A |
 
-## Conditions sur l'ensemble du code
+### Conditions sur l'ensemble du code
 
 Les conditions sur l'ensemble du code ne s'appliquent qu'aux branches à longue durée de vie.
 
 | Métrique | Description | Opérateur | Valeur |
 | --- | --- | --- | --- |
 | Couverture | Pourcentage de code couvert par les tests | est inférieur à | 80.0% |
+
+### Résultats
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=vaz8u_dev-mobile-m2&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=vaz8u_dev-mobile-m2)
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=vaz8u_dev-mobile-m2&metric=bugs)](https://sonarcloud.io/summary/new_code?id=vaz8u_dev-mobile-m2)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=vaz8u_dev-mobile-m2&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=vaz8u_dev-mobile-m2)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=vaz8u_dev-mobile-m2&metric=coverage)](https://sonarcloud.io/summary/new_code?id=vaz8u_dev-mobile-m2)
+[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=vaz8u_dev-mobile-m2&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=vaz8u_dev-mobile-m2)
+
+Etudes des résultats: la quality gate à échouée car les critères de Coverage de code n'ont pas été validés. 
+Comme l'on peut le voir, il y a environ 3% de coverage dans le code. Le test prend en compte des fichiers qui ne peuvent pas être testés ou des fichiers qui n'ont pas d'utilité à l'être. 
+Seulement quelques méthodes métiers sont testés.
 
 
 ## Instructions de Déploiement
