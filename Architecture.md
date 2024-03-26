@@ -45,34 +45,10 @@ Descriptions des dossiers :
   * src : code source
   * test : fichiers de tests
 
-Un diagramme Use Case de notre application.
+Un diagramm
+![usecase drawio](https://github.com/vaz8u/wakeUp/assets/71125325/25ed31f7-6471-49b7-a278-e0486dca3047)
+e Use Case de notre application.
 
-![use_case drawio](https://github.com/vaz8u/wakeUp/assets/59067368/70b6527d-7545-495b-a428-daf5f483d30a)
-```mermaid
-%%{ init: {
-    'themeVariables':
-        { 'fontSize': '12px', 'fontFamily': 'Inter'}
-} }%%
-flowchart LR
-    subgraph 'Application WakeUp'
-    uc1((Voir Alarmes))
-    uc2((Créer alarme classique))
-    uc3((Créer alarme avancée))
-    uc4((Modifier paramètres))
-    uc5((Modifier ou Supprimer une alarme))
-    uc6((Voir et importer des calendriers))
-    uc7((Se connecter / Déconnecter))
-    end
-    user[Utilisateur👤]
-    user --> uc1
-    user --> uc2
-    user --> uc3
-    user --> uc4
-    user --> uc5
-    user --> uc6
-    user --> uc7
-
-```
 ## Composants Principaux
 Le dossier `dev-mobile-m2` contient la logique de l'application mobile. Le dossier `wake-up-api` contient la logique de l'API.
 Nous utilisons graphql pour l'API.
