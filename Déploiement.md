@@ -91,9 +91,3 @@ Les conditions sur l'ensemble du code ne s'appliquent qu'aux branches à longue 
 Etudes des résultats: la quality gate à échouée car les critères de Coverage de code n'ont pas été validés. 
 Comme l'on peut le voir, il y a environ 3% de coverage dans le code. Le test prend en compte des fichiers qui ne peuvent pas être testés ou des fichiers qui n'ont pas d'utilité à l'être. 
 Seulement quelques méthodes métiers sont testés.
-
-
-## Instructions de Déploiement
-
-
-Comment déployer l'application en production.
